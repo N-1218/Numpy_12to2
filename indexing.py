@@ -30,9 +30,9 @@ import numpy as np
 # print(arr1.shape)
 
 
-# arr=np.array([[1,2,3,4],
-#                [5,6,7,8],
-#               [9,10,11,12]])
-# print(arr.shape)
+arr=np.array([[[1,2,3,4],
+               [5,6,7,8],
+              [9,10,11,12]]])
+print(arr.shape)
 
-arr=np.array(['helo','helo'])
+# arr=np.array(['helo','helo'])

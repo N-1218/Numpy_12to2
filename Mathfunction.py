@@ -1,0 +1,11 @@
+import numpy as np
+arr=np.array([1,2,4,45,775,22,4])
+arr1=np.array([1,2,4,45,775,22,4])
+print("Addition : ",np.add(arr,arr1))
+print("SUbstarction : ",np.subtract(arr,arr1))
+print("Multiplication : ",np.multiply(arr,arr1))
+print("division : ",np.divide(arr,arr1))
+print("square root : ",np.sqrt(arr))
+print("module : ",np.mod(arr,arr1))
+print("sq : ",np.square(arr1))
+print("power : ",np.power(arr,arr1))
